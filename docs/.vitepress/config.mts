@@ -8,14 +8,14 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: '首页', link: '/' },
-      { text: 'basic-web-pentest', link: '/basic-web-pentest/' }
+      { text: 'basic-web-pentest', link: '/basic-web-pentest' }
     ],
 
     sidebar: [
       {
         text: '文章',
         items: [
-          { text: 'basic-web-pentest 解析', link: '/basic-web-pentest/' }
+          { text: 'basic-web-pentest 解析', link: '/basic-web-pentest' }
         ]
       }
     ],
