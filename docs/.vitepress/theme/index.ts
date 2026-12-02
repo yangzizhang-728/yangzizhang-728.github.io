@@ -73,10 +73,55 @@ function toggleMatrix(show: boolean) {
   c.style.display = show ? 'block' : 'none'
 }
 
+// 背景音乐播放器（全局悬浮按钮）
+function initMusicPlayer() {
+  if (typeof window === 'undefined') return
+  if (document.getElementById('bgm-player')) return
+
+  const audio = document.createElement('audio')
+  audio.id = 'bgm-audio'
+  audio.src = '/victory.mp3'
+  audio.loop = true
+  audio.preload = 'auto'
+
+  const btn = document.createElement('button')
+  btn.id = 'bgm-player'
+  btn.className = 'bgm-player'
+  btn.setAttribute('aria-label', '播放/暂停背景音乐')
+  btn.setAttribute('title', '播放背景音乐 · Victory')
+  btn.innerHTML = '<span class="bgm-icon">♪</span>'
+
+  let playing = false
+
+  btn.addEventListener('click', () => {
+    if (playing) {
+      audio.pause()
+      btn.classList.remove('is-playing')
+      playing = false
+    } else {
+      audio
+        .play()
+        .then(() => {
+          btn.classList.add('is-playing')
+          playing = true
+        })
+        .catch(() => {
+          btn.classList.add('is-error')
+          window.setTimeout(() => btn.classList.remove('is-error'), 2500)
+        })
+    }
+  })
+
+  document.body.appendChild(audio)
+  document.body.appendChild(btn)
+}
+
 export default {
   extends: DefaultTheme,
   enhanceApp({ router }) {
     if (typeof window === 'undefined') return
+
+    initMusicPlayer()
 
     const handle = () => {
       window.setTimeout(() => {

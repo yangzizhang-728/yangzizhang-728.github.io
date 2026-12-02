@@ -343,6 +343,64 @@ code, kbd, pre, .mono {
   padding: 1px 10px;
 }
 
+/* ---------- 背景音乐播放器 ---------- */
+.bgm-player {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--sao-carbon);
+  border: 1px solid var(--sao-green);
+  color: var(--sao-green);
+  cursor: pointer;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  padding: 0;
+  box-shadow: 0 0 14px rgba(0, 217, 146, 0.35);
+  transition: all 0.25s ease;
+}
+
+.bgm-player:hover {
+  box-shadow: 0 0 26px rgba(0, 217, 146, 0.6);
+  transform: scale(1.08);
+}
+
+.bgm-player .bgm-icon {
+  display: block;
+  line-height: 1;
+}
+
+.bgm-player.is-playing {
+  background: var(--sao-green);
+  color: #04120b;
+  animation: bgmPulse 2s ease-in-out infinite;
+}
+
+.bgm-player.is-playing .bgm-icon {
+  animation: bgmSpin 3s linear infinite;
+}
+
+.bgm-player.is-error {
+  border-color: #ff4d6d;
+  color: #ff4d6d;
+  box-shadow: 0 0 16px rgba(255, 77, 109, 0.5);
+}
+
+@keyframes bgmPulse {
+  0%, 100% { box-shadow: 0 0 12px rgba(0, 217, 146, 0.4); }
+  50% { box-shadow: 0 0 28px rgba(0, 217, 146, 0.8); }
+}
+
+@keyframes bgmSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
 /* ---------- 页面内容（文章页）暗色 ---------- */
 .VPDoc {
   background: var(--sao-black);
