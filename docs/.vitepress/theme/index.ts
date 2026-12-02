@@ -80,7 +80,7 @@ function initMusicPlayer() {
 
   const audio = document.createElement('audio')
   audio.id = 'bgm-audio'
-  audio.src = '/victory.mp3'
+  audio.src = '/crypto.mp3'
   audio.loop = true
   audio.preload = 'auto'
 
@@ -88,7 +88,7 @@ function initMusicPlayer() {
   btn.id = 'bgm-player'
   btn.className = 'bgm-player'
   btn.setAttribute('aria-label', '播放/暂停背景音乐')
-  btn.setAttribute('title', '播放背景音乐 · Victory')
+  btn.setAttribute('title', '播放背景音乐 · Crypto')
   btn.innerHTML = '<span class="bgm-icon">♪</span>'
 
   let playing = false

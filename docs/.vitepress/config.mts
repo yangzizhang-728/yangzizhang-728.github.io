@@ -28,6 +28,11 @@ export default defineConfig({
 
     socialLinks: [
       { icon: 'github', link: 'https://github.com/yangzizhang-728/basic-web-pentest' }
-    ]
+    ],
+
+    footer: {
+      message: '背景音乐 "Crypto" by Kevin MacLeod (incompetech.com) · 基于 CC BY 4.0 授权',
+      copyright: '© 2026 骚阳的安全博客'
+    }
   }
 })
