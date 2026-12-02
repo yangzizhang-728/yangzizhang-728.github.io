@@ -1,9 +1,3 @@
 node_modules/
 docs/.vitepress/cache/
 docs/.vitepress/dist/
-
-# 背景音乐等大体积音频（版权/体积原因不入库，本地自行放入 public/）
-docs/public/*.mp3
-docs/public/*.ogg
-docs/public/*.wav
-docs/public/*.m4a
