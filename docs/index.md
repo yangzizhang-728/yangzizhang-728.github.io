@@ -4,4 +4,4 @@
 
 ## 文章列表
 
-- [给 AI Agent 装一个「安全员」：从零构建可审计的 Web 渗透测试技能包 basic-web-pentest](/basic-web-pentest)（2026-12-02）
+- [给 AI Agent 装一个「安全员」：从零构建可审计的 Web 渗透测试技能包 basic-web-pentest](/basic-web-pentest/)（2026-12-02）
