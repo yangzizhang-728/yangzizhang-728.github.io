@@ -16,7 +16,8 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '安全研究', link: '/security-research' },
       { text: 'AI Agent', link: '/ai-agent' },
-      { text: '实战笔记', link: '/practical-notes' }
+      { text: '实战笔记', link: '/practical-notes' },
+      { text: '联系我', link: '/contact' }
     ],
 
     sidebar: [
