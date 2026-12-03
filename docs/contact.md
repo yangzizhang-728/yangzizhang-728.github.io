@@ -14,7 +14,7 @@ title: 联系我
 <div class="topic-hero-body">
 <div class="topic-kicker">// CONTACT</div>
 <h1 class="topic-title glitch" data-text="联系我">联系我</h1>
-<p class="topic-desc">安全研究、AI Agent、渗透测试，或者只是看到文章有问题想抬杠——都欢迎直接找我。</p>
+<p class="topic-desc">想共同探讨网络安全研究、AI Agent 安全、渗透测试、代码审计等等网络安全问题，或看完我的文章觉得有问题想抬杠——都可以来找我，线下碰一碰也行。</p>
 <div class="topic-stats">
 <div class="stat"><b>QQ</b><span>INSTANT MSG</span></div>
 <div class="stat"><b>WECHAT</b><span>SCAN QR</span></div>
