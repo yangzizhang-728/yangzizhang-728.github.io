@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: 阅读文章
-      link: /basic-web-pentest
+      link: /security-research.html
     - theme: alt
       text: GitHub
       link: https://github.com/yangzizhang-728
@@ -17,16 +17,37 @@ features:
   - icon: 🛡️
     title: 安全研究
     details: 渗透测试、漏洞分析、攻击路径研究
+    link: /security-research.html
   - icon: 🤖
     title: AI Agent
     details: 把安全纪律写进 AI 的技能文件
+    link: /basic-web-pentest.html
   - icon: ⚡
     title: 实战笔记
     details: 可复现、可审计的实战记录
+    link: /security-research.html
 ---
 
 <div class="sao-articles">
   <h2>最新文章</h2>
+
+  <a class="article-card" href="/agentic-ai-top10-2026.html">
+    <div class="article-title">OWASP Agentic AI Top 10 2026 安全风险解读</div>
+    <div class="article-meta">
+      <span class="tag">AI 安全</span>
+      <span>2026-12-03</span>
+      <span>agentic-ai-top10-2026</span>
+    </div>
+  </a>
+
+  <a class="article-card" href="/agentic-ai-top10-2025.html">
+    <div class="article-title">Agent 安全与 OWASP LLM Top 10：从大模型推理机制到全生命周期风险防御</div>
+    <div class="article-meta">
+      <span class="tag">LLM 安全</span>
+      <span>2026-12-03</span>
+      <span>agentic-ai-top10-2025</span>
+    </div>
+  </a>
 
   <a class="article-card" href="/basic-web-pentest.html">
     <div class="article-title">给 AI Agent 装一个「安全员」：从零构建可审计的 Web 渗透测试技能包</div>

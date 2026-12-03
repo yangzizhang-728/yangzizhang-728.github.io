@@ -14,13 +14,16 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: '首页', link: '/' },
+      { text: '安全研究', link: '/security-research' },
       { text: 'basic-web-pentest', link: '/basic-web-pentest' }
     ],
 
     sidebar: [
       {
-        text: '文章',
+        text: '安全研究',
         items: [
+          { text: 'Agentic AI Top 10 2026', link: '/agentic-ai-top10-2026' },
+          { text: 'Agent 安全与 OWASP LLM Top 10', link: '/agentic-ai-top10-2025' },
           { text: 'basic-web-pentest 解析', link: '/basic-web-pentest' }
         ]
       }
