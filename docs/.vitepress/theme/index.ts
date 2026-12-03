@@ -67,10 +67,19 @@ function isHome() {
   )
 }
 
-function toggleMatrix(show: boolean) {
-  const c = document.getElementById('matrix-rain')
+// 专题页也开矩阵雨，但更淡，不抢正文
+function isTopic() {
+  const p = window.location.pathname
+  return ['/security-research', '/ai-agent', '/practical-notes'].some((t) =>
+    p.startsWith(t)
+  )
+}
+
+function toggleMatrix(show: boolean, opacity = 0.14) {
+  const c = document.getElementById('matrix-rain') as HTMLCanvasElement | null
   if (!c) return
   c.style.display = show ? 'block' : 'none'
+  c.style.opacity = String(opacity)
 }
 
 // 背景音乐播放器（全局悬浮按钮）
@@ -127,7 +136,10 @@ export default {
       window.setTimeout(() => {
         if (isHome()) {
           initMatrixRain()
-          toggleMatrix(true)
+          toggleMatrix(true, 0.14)
+        } else if (isTopic()) {
+          initMatrixRain()
+          toggleMatrix(true, 0.07)
         } else {
           toggleMatrix(false)
         }

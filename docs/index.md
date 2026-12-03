@@ -21,11 +21,11 @@ features:
   - icon: 🤖
     title: AI Agent
     details: 把安全纪律写进 AI 的技能文件
-    link: /basic-web-pentest.html
+    link: /ai-agent.html
   - icon: ⚡
     title: 实战笔记
     details: 可复现、可审计的实战记录
-    link: /security-research.html
+    link: /practical-notes.html
 ---
 
 <div class="sao-articles">
