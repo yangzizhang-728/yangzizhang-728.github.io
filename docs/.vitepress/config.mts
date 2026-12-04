@@ -30,7 +30,11 @@ export default defineConfig({
       },
       {
         text: 'AI Agent',
-        items: [{ text: 'basic-web-pentest 解析', link: '/basic-web-pentest' }]
+        items: [
+          { text: 'AI Skill：机制、编写与安全实践', link: '/ai-skill-security-practice' },
+          { text: 'MCP：协议机制、落地配置与安全实践', link: '/mcp-security-practice' },
+          { text: 'basic-web-pentest 解析', link: '/basic-web-pentest' }
+        ]
       }
     ],
 

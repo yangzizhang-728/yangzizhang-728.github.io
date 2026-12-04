@@ -31,6 +31,24 @@ features:
 <div class="sao-articles">
   <h2>最新文章</h2>
 
+  <a class="article-card" href="/ai-skill-security-practice.html">
+    <div class="article-title">AI Skill：机制、编写与安全实践</div>
+    <div class="article-meta">
+      <span class="tag">AI Agent</span>
+      <span>2026-12-04</span>
+      <span>ai-skill-security-practice</span>
+    </div>
+  </a>
+
+  <a class="article-card" href="/mcp-security-practice.html">
+    <div class="article-title">MCP：协议机制、落地配置与安全实践</div>
+    <div class="article-meta">
+      <span class="tag">AI Agent</span>
+      <span>2026-12-04</span>
+      <span>mcp-security-practice</span>
+    </div>
+  </a>
+
   <a class="article-card" href="/agentic-ai-top10-2026.html">
     <div class="article-title">OWASP Agentic AI Top 10 2026 安全风险解读</div>
     <div class="article-meta">
