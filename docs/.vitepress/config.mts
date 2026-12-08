@@ -35,6 +35,12 @@ export default defineConfig({
           { text: 'MCP：协议机制、落地配置与安全实践', link: '/mcp-security-practice' },
           { text: 'basic-web-pentest 解析', link: '/basic-web-pentest' }
         ]
+      },
+      {
+        text: '实战笔记',
+        items: [
+          { text: '免杀：静态与动态对抗', link: '/av-evasion-notes' }
+        ]
       }
     ],
 

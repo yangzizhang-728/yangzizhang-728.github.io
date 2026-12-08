@@ -31,6 +31,15 @@ features:
 <div class="sao-articles">
   <h2>最新文章</h2>
 
+  <a class="article-card" href="/av-evasion-notes.html">
+    <div class="article-title">免杀：静态与动态对抗的原理拆解与实战复现</div>
+    <div class="article-meta">
+      <span class="tag">实战笔记</span>
+      <span>2026-12-08</span>
+      <span>av-evasion-notes</span>
+    </div>
+  </a>
+
   <a class="article-card" href="/ai-skill-security-practice.html">
     <div class="article-title">AI Skill：机制、编写与安全实践</div>
     <div class="article-meta">
