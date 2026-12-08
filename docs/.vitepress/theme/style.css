@@ -4,76 +4,80 @@
    亮色：白帽蓝图 + 荧光墨绿（打印终端 / HUD）
    ============================================ */
 
-/* ---------- 主题变量：白天（默认回落） ---------- */
+/* ---------- 主题变量：白天（网络安全指挥中心） ---------- */
 :root {
-  /* 画布：纸白 + 蓝图网格 */
-  --vp-c-bg: #f5f8f6;
+  /* 冷白玻璃 + 深蓝墨色 */
+  --vp-c-bg: #f4f7fb;
   --vp-c-bg-alt: #ffffff;
   --vp-c-bg-elv: #ffffff;
-  --vp-c-bg-soft: #eaf1ed;
+  --vp-c-bg-soft: #e9eff7;
 
-  /* 墨绿信号色 */
-  --vp-c-brand-1: #00875a;
-  --vp-c-brand-2: #00a870;
-  --vp-c-brand-3: #006b47;
-  --vp-c-brand-soft: rgba(0, 135, 90, 0.12);
+  /* 深蓝主色（低饱和） */
+  --vp-c-brand-1: #1e5f8c;
+  --vp-c-brand-2: #2b7ba8;
+  --vp-c-brand-3: #164a6e;
+  --vp-c-brand-soft: rgba(30, 95, 140, 0.10);
 
-  /* 中性灰阶 */
-  --vp-c-default-1: #dbe5df;
-  --vp-c-default-2: #ccd8d2;
-  --vp-c-default-3: #bccac3;
+  /* 中性冷灰 */
+  --vp-c-default-1: #dbe4ef;
+  --vp-c-default-2: #ccd8e6;
+  --vp-c-default-3: #bccbdc;
 
-  /* 文字层级：印刷墨色 */
-  --vp-c-text-1: #0b1512;
-  --vp-c-text-2: #33413c;
-  --vp-c-text-3: #5c6b64;
+  /* 文字层级：深蓝墨 */
+  --vp-c-text-1: #0c1b2a;
+  --vp-c-text-2: #2f4356;
+  --vp-c-text-3: #5f7386;
 
   /* 分隔与边框 */
-  --vp-c-divider: #cfdad4;
-  --vp-c-border: #d2ddd7;
-  --vp-c-gutter: #f5f8f6;
+  --vp-c-divider: #d6e1ee;
+  --vp-c-border: #d9e4f0;
+  --vp-c-gutter: #f4f7fb;
 
   /* 首页 hero 专属 */
   --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: linear-gradient(115deg, #00553a 0%, #00a870 45%, #0090c8 100%);
+  --vp-home-hero-name-background: linear-gradient(112deg, #0f3350 0%, #23689c 52%, #4a9bc6 100%);
   --vp-home-hero-image-background-image: none;
   --vp-home-hero-image-filter: none;
 
-  /* 自定义品牌色 */
-  --sao-rgb: 0, 135, 90;
-  --sao-green: #00875a;
-  --sao-mint: #007a55;
-  --sao-cyan: #0090c8;
-  --sao-bg: #f5f8f6;
+  /* 自定义品牌色：亮色下"green"这个变量承载冷调钢蓝，避免大面积改名 */
+  --sao-rgb: 30, 95, 140;
+  --sao-green: #1e5f8c;
+  --sao-mint: #24688f;
+  --sao-cyan: #3c8db8;
+  --sao-bg: #f4f7fb;
   --sao-surface: #ffffff;
-  --sao-surface-2: #eef3f0;
-  --sao-surface-3: #f0f6f2;
-  --sao-nav-bg: rgba(245, 248, 246, 0.82);
-  --sao-border: #cfdad4;
-  --sao-border-soft: rgba(120, 150, 138, 0.35);
-  --sao-ink: #0b1512;
-  --sao-ink-2: #33413c;
-  --sao-ink-3: #5c6b64;
-  /* 终端配色：亮色主题 = 打印纸上的墨绿 */
-  --sao-term-bar: #e9f0ec;
-  --sao-term-bg: #f0f6f2;
-  --sao-term-fg: #0a4b36;
-  --sao-term-ok: #00795c;
-  --sao-term-dim: #7c8f86;
-  --sao-term-warn: #9a5b00;
+  --sao-surface-2: #edf3fa;
+  --sao-surface-3: #f1f6fb;
+  --sao-nav-bg: rgba(244, 247, 251, 0.78);
+  --sao-border: #d9e4f0;
+  --sao-border-soft: rgba(150, 170, 192, 0.45);
+  --sao-ink: #0c1b2a;
+  --sao-ink-2: #2f4356;
+  --sao-ink-3: #5f7386;
+  /* 终端配色：亮色主题 = 指挥中心大屏上的深蓝细字 */
+  --sao-term-bar: #e6eef7;
+  --sao-term-bg: #f0f5fb;
+  --sao-term-fg: #1b4b6b;
+  --sao-term-ok: #14688f;
+  --sao-term-dim: #718698;
+  --sao-term-warn: #8a5a1a;
   /* 装饰 */
-  --sao-grid: rgba(0, 135, 90, 0.09);
-  --sao-glow: rgba(0, 168, 112, 0.22);
-  --sao-glow-strong: rgba(0, 168, 112, 0.45);
-  --sao-shadow: 0 18px 44px rgba(10, 45, 32, 0.10);
-  --sao-shadow-sm: 0 8px 20px rgba(10, 45, 32, 0.07);
-  --sao-glitch-1: #0090c8;
-  --sao-glitch-2: #d81b60;
+  --sao-grid: rgba(30, 95, 140, 0.085);
+  --sao-glow: rgba(46, 120, 178, 0.18);
+  --sao-glow-strong: rgba(46, 120, 178, 0.34);
+  --sao-shadow: 0 22px 50px rgba(16, 45, 75, 0.09);
+  --sao-shadow-sm: 0 8px 20px rgba(16, 45, 75, 0.06);
+  --sao-glitch-1: #2b7fae;
+  --sao-glitch-2: #8f4a6a;
   --sao-on-accent: #ffffff;
-  --sao-card-tint: rgba(0, 135, 90, 0.05);
-  --sao-scanline: rgba(0, 70, 50, 0.08);
-  --sao-scan-opacity: 0.55;
+  --sao-card-tint: rgba(30, 95, 140, 0.045);
+  --sao-scanline: rgba(20, 60, 100, 0.06);
+  --sao-scan-opacity: 0.5;
   --sao-qr-bg: #ffffff;
+  /* 指挥中心专属 */
+  --sao-beam: rgba(255, 255, 255, 0.92);
+  --sao-floor: rgba(46, 120, 178, 0.10);
+  --sao-line: rgba(30, 95, 140, 0.16);
 }
 
 /* ---------- 主题变量：黑夜 ---------- */
@@ -215,15 +219,16 @@ code, kbd, pre, .mono {
   overflow: hidden;
 }
 
-/* 白天：叠一层大网格，像工程图纸 */
+/* 白天：落地窗自然光 + 地面蓝光反射 + 双层细网格（指挥中心大屏） */
 html:not(.dark) .VPHomeHero {
   background-image:
-    linear-gradient(var(--sao-grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--sao-grid) 1px, transparent 1px),
-    linear-gradient(rgba(0, 135, 90, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 135, 90, 0.035) 1px, transparent 1px),
-    radial-gradient(ellipse 80% 60% at 50% -10%, rgba(0, 168, 112, 0.16), transparent 70%);
-  background-size: 44px 44px, 44px 44px, 220px 220px, 220px 220px, 100% 100%;
+    radial-gradient(ellipse 62% 62% at 8% -14%, var(--sao-beam), rgba(255, 255, 255, 0) 62%),
+    radial-gradient(ellipse 50% 40% at 92% -6%, rgba(214, 233, 248, 0.85), rgba(214, 233, 248, 0) 60%),
+    linear-gradient(to top, var(--sao-floor), rgba(46, 120, 178, 0) 26%),
+    linear-gradient(rgba(30, 95, 140, 0.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 95, 140, 0.075) 1px, transparent 1px),
+    linear-gradient(180deg, #f8fbff 0%, #eef4fb 62%, #e7eefa 100%);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px, 100% 100%;
 }
 
 /* 顶部扫描线光带 */
@@ -240,7 +245,7 @@ html:not(.dark) .VPHomeHero {
   z-index: 1;
 }
 
-/* 白天：HUD 四角括号 */
+/* 白天：HUD 四角括号（大屏取景框） */
 html:not(.dark) .VPHomeHero::after {
   content: '';
   position: absolute;
@@ -248,15 +253,15 @@ html:not(.dark) .VPHomeHero::after {
   pointer-events: none;
   z-index: 1;
   background:
-    linear-gradient(var(--sao-green), var(--sao-green)) left top / 22px 1px no-repeat,
-    linear-gradient(var(--sao-green), var(--sao-green)) left top / 1px 22px no-repeat,
-    linear-gradient(var(--sao-green), var(--sao-green)) right top / 22px 1px no-repeat,
-    linear-gradient(var(--sao-green), var(--sao-green)) right top / 1px 22px no-repeat,
-    linear-gradient(var(--sao-green), var(--sao-green)) left bottom / 22px 1px no-repeat,
-    linear-gradient(var(--sao-green), var(--sao-green)) left bottom / 1px 22px no-repeat,
-    linear-gradient(var(--sao-green), var(--sao-green)) right bottom / 22px 1px no-repeat,
-    linear-gradient(var(--sao-green), var(--sao-green)) right bottom / 1px 22px no-repeat;
-  opacity: 0.45;
+    linear-gradient(var(--sao-green), var(--sao-green)) left top / 26px 1px no-repeat,
+    linear-gradient(var(--sao-green), var(--sao-green)) left top / 1px 26px no-repeat,
+    linear-gradient(var(--sao-green), var(--sao-green)) right top / 26px 1px no-repeat,
+    linear-gradient(var(--sao-green), var(--sao-green)) right top / 1px 26px no-repeat,
+    linear-gradient(var(--sao-green), var(--sao-green)) left bottom / 26px 1px no-repeat,
+    linear-gradient(var(--sao-green), var(--sao-green)) left bottom / 1px 26px no-repeat,
+    linear-gradient(var(--sao-green), var(--sao-green)) right bottom / 26px 1px no-repeat,
+    linear-gradient(var(--sao-green), var(--sao-green)) right bottom / 1px 26px no-repeat;
+  opacity: 0.32;
 }
 
 @keyframes scanline {
@@ -345,17 +350,17 @@ html:not(.dark) .VPHomeHero::after {
   box-shadow: 0 0 24px var(--sao-glow-strong);
 }
 
-/* 白天：主按钮直接实心墨绿，白字，最抓眼 */
+/* 白天：主按钮深蓝实心，白字，冷调投影 */
 html:not(.dark) .VPHomeHero .actions .VPButton.brand {
-  background: var(--sao-green);
+  background: linear-gradient(135deg, #164a6e 0%, #1e5f8c 60%, #2b6f96 100%);
   color: #ffffff;
-  border-color: var(--sao-green);
-  box-shadow: 0 8px 22px rgba(0, 135, 90, 0.28);
+  border-color: rgba(22, 74, 110, 0.9);
+  box-shadow: 0 10px 26px rgba(16, 58, 92, 0.24);
 }
 
 html:not(.dark) .VPHomeHero .actions .VPButton.brand:hover {
-  background: #006b47;
-  box-shadow: 0 12px 30px rgba(0, 135, 90, 0.38);
+  background: linear-gradient(135deg, #103a58 0%, #164a6e 100%);
+  box-shadow: 0 14px 34px rgba(16, 58, 92, 0.32);
 }
 
 .VPHomeHero .actions .VPButton.alt {
@@ -1152,5 +1157,251 @@ html:not(.dark) .vp-doc .custom-block {
   }
   html:not(.dark) .VPHomeHero::after {
     inset: 14px;
+  }
+}
+
+/* ============================================
+   白天专属：网络安全指挥中心
+   冷白 / 深蓝 / 玻璃大屏 / 缓慢推进
+   ============================================ */
+
+/* 大屏上的细网格 + 极慢推进（60s 一个来回，几乎察觉不到的"镜头前推"） */
+html:not(.dark) .VPHomeHero .container {
+  position: relative;
+}
+
+html:not(.dark) .VPHomeHero .container::before {
+  content: '';
+  position: absolute;
+  inset: -46% -12%;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(30, 95, 140, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 95, 140, 0.06) 1px, transparent 1px);
+  background-size: 200px 200px;
+  -webkit-mask-image: radial-gradient(ellipse 62% 58% at 50% 45%, #000 12%, transparent 76%);
+  mask-image: radial-gradient(ellipse 62% 58% at 50% 45%, #000 12%, transparent 76%);
+  animation: hudPush 60s ease-in-out infinite alternate;
+}
+
+@keyframes hudPush {
+  from { transform: scale(1); }
+  to { transform: scale(1.07); }
+}
+
+/* 大屏左上角状态标签 */
+html:not(.dark) .VPHomeHero .container::after {
+  content: 'GLOBAL THREAT MAP  ·  LIVE FEED  ·  SOC 7×24';
+  position: absolute;
+  left: 30px;
+  top: -44px;
+  z-index: 2;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: rgba(30, 95, 140, 0.42);
+  pointer-events: none;
+}
+
+html:not(.dark) .VPHomeHero .main {
+  position: relative;
+  z-index: 2;
+}
+
+/* 悬浮全息面板：少量、克制、缓慢漂浮 */
+html:not(.dark) .VPHomeHero .main::before,
+html:not(.dark) .VPHomeHero .main::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  width: 186px;
+  height: 108px;
+  border: 1px solid var(--sao-line);
+  border-radius: 8px;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(30, 95, 140, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 95, 140, 0.04) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.62), rgba(212, 232, 248, 0.22));
+  background-size: 100% 18px, 24px 100%, 100% 100%;
+  box-shadow: 0 12px 34px rgba(16, 58, 92, 0.08), inset 0 0 26px rgba(255, 255, 255, 0.55);
+  opacity: 0.8;
+  animation: holoFloat 18s ease-in-out infinite alternate;
+}
+
+html:not(.dark) .VPHomeHero .main::before {
+  top: 4%;
+  translate: 26% 0;
+}
+
+html:not(.dark) .VPHomeHero .main::after {
+  bottom: 2%;
+  width: 128px;
+  height: 74px;
+  translate: 62% 0;
+  animation-delay: -7s;
+}
+
+@keyframes holoFloat {
+  from { translate: 26% -6px; }
+  to { translate: 26% 8px; }
+}
+
+/* 第二块面板单独浮动幅度（避免两块同频） */
+html:not(.dark) .VPHomeHero .main::after {
+  animation-name: holoFloatSmall;
+}
+
+@keyframes holoFloatSmall {
+  from { translate: 62% 6px; }
+  to { translate: 62% -7px; }
+}
+
+/* 导航：冷白玻璃 + 一道极细蓝色发丝线 */
+html:not(.dark) .VPNav {
+  box-shadow: 0 1px 0 rgba(30, 95, 140, 0.10), 0 10px 30px rgba(16, 58, 92, 0.06);
+  border-bottom-color: rgba(30, 95, 140, 0.10);
+}
+
+/* 专题页大屏：玻璃质感 + 内部细网格 */
+html:not(.dark) .topic-hero {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(240, 246, 253, 0.9)),
+    radial-gradient(120% 100% at 0% 0%, rgba(46, 120, 178, 0.10), transparent 55%);
+  border-color: rgba(30, 95, 140, 0.18);
+  box-shadow:
+    0 24px 56px rgba(16, 58, 92, 0.10),
+    0 1px 0 rgba(255, 255, 255, 0.85) inset;
+  backdrop-filter: blur(3px);
+}
+
+html:not(.dark) .term-bar {
+  background: rgba(233, 241, 250, 0.9);
+  border-bottom-color: rgba(30, 95, 140, 0.14);
+}
+
+html:not(.dark) .topic-term {
+  background-color: rgba(241, 246, 252, 0.92);
+  background-image:
+    linear-gradient(rgba(30, 95, 140, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 95, 140, 0.05) 1px, transparent 1px);
+  background-size: 22px 22px;
+  border-top-color: rgba(30, 95, 140, 0.14);
+}
+
+/* 数据面板：像大屏底部的指标条 */
+html:not(.dark) .topic-stats .stat b {
+  text-shadow: none;
+  color: #17527c;
+}
+
+html:not(.dark) .topic-stats {
+  border-top-color: rgba(30, 95, 140, 0.18);
+}
+
+/* 卡片：白玻璃 + hover 冷调上浮 */
+html:not(.dark) .article-card,
+html:not(.dark) .topic-card,
+html:not(.dark) .VPFeatures .item,
+html:not(.dark) .contact-card {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(247, 251, 255, 0.9));
+  border-color: rgba(30, 95, 140, 0.14);
+  box-shadow: 0 6px 18px rgba(16, 58, 92, 0.05);
+}
+
+html:not(.dark) .article-card:hover,
+html:not(.dark) .topic-card:hover,
+html:not(.dark) .VPFeatures .item:hover {
+  border-color: rgba(30, 95, 140, 0.42);
+  box-shadow: 0 16px 40px rgba(16, 58, 92, 0.12);
+}
+
+html:not(.dark) .VPFeatures .item:hover {
+  transform: translateY(-4px);
+}
+
+/* 正文区：代码块 / 表格在冷白上保持纤细 */
+html:not(.dark) .vp-doc div[class*='language-'] {
+  border: 1px solid rgba(30, 95, 140, 0.12);
+  background-color: #f3f7fc;
+}
+
+html:not(.dark) .vp-doc table {
+  border-color: rgba(30, 95, 140, 0.16);
+}
+
+html:not(.dark) .vp-doc th {
+  background-color: rgba(233, 241, 250, 0.75);
+}
+
+html:not(.dark) .vp-doc blockquote {
+  border-left-color: rgba(30, 95, 140, 0.35);
+  background-color: rgba(237, 243, 250, 0.6);
+}
+
+/* 侧边栏 / 页脚：不要纯白块，压一点冷灰 */
+html:not(.dark) .VPSidebar,
+html:not(.dark) .VPFooter,
+html:not(.dark) .VPLocalNav {
+  background-color: #f7fafd;
+  border-color: rgba(30, 95, 140, 0.12);
+}
+
+/* 滚动条冷调 */
+html:not(.dark) ::-webkit-scrollbar-thumb {
+  background: rgba(30, 95, 140, 0.22);
+}
+
+html:not(.dark) ::-webkit-scrollbar-thumb:hover {
+  background: rgba(30, 95, 140, 0.42);
+}
+
+/* 小屏：收起全息面板与状态标签，避免挤压文字 */
+@media (max-width: 900px) {
+  html:not(.dark) .VPHomeHero .main::before,
+  html:not(.dark) .VPHomeHero .main::after,
+  html:not(.dark) .VPHomeHero .container::after {
+    display: none;
+  }
+  html:not(.dark) .VPHomeHero .container::before {
+    inset: -30% -20%;
+    animation-duration: 80s;
+  }
+}
+
+/* Hero 内部那张"透明大屏"：全球拓扑画布，压在文字下面、背景上面 */
+.hero-topology {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+html:not(.dark) .VPHomeHero .container {
+  z-index: 2;
+}
+
+/* 白天：Hero 留出更多呼吸感，像空旷的指挥大厅 */
+html:not(.dark) .VPHomeHero {
+  padding: 118px 24px 104px !important;
+}
+
+/* 文字块下方垫一层极淡的雾，保证拓扑线条不穿过标题 */
+html:not(.dark) .VPHomeHero .main {
+  background: radial-gradient(ellipse 74% 130% at 50% 48%, rgba(250, 252, 255, 0.72), rgba(250, 252, 255, 0) 74%);
+}
+
+/* 白天：Features 区留一点透明度，让底层的拓扑数据流透出来 */
+html:not(.dark) .VPFeatures {
+  background: linear-gradient(180deg, rgba(244, 247, 251, 0.92), rgba(240, 245, 252, 0.96));
+}
+
+/* 小屏收一收：别让 Hero 太占屏 */
+@media (max-width: 900px) {
+  html:not(.dark) .VPHomeHero {
+    padding: 84px 20px 68px !important;
   }
 }
