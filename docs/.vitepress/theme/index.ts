@@ -1,7 +1,24 @@
 import DefaultTheme from 'vitepress/theme'
 import './style.css'
 
-// 黑客帝国风格矩阵雨（仅首页显示）
+// 黑客帝国风格矩阵雨（首页 / 专题页），跟随白天黑夜自动换墨色
+type MatrixPalette = {
+  fade: string
+  head: string
+  body: string
+}
+
+const MATRIX_PALETTES: Record<'dark' | 'light', MatrixPalette> = {
+  // 黑夜：翡翠绿荧光
+  dark: { fade: 'rgba(5, 5, 7, 0.10)', head: '#7dffd2', body: '#00d992' },
+  // 白天：纸上墨绿，像打印出来的数据流
+  light: { fade: 'rgba(245, 248, 246, 0.16)', head: '#00663f', body: '#12a06a' },
+}
+
+function currentMode(): 'dark' | 'light' {
+  return document.documentElement.classList.contains('dark') ? 'dark' : 'light'
+}
+
 function initMatrixRain() {
   if (typeof window === 'undefined') return
   if (document.getElementById('matrix-rain')) return
@@ -20,7 +37,7 @@ function initMatrixRain() {
   })
   document.body.appendChild(canvas)
 
-  const ctx = canvas.getContext('2d')
+  const ctx = canvas.getContext('2d')!
   if (!ctx) return
 
   const chars =
@@ -28,6 +45,7 @@ function initMatrixRain() {
   const fontSize = 16
   let columns = 0
   let drops: number[] = []
+  let palette = MATRIX_PALETTES[currentMode()]
 
   function resize() {
     canvas.width = window.innerWidth
@@ -38,14 +56,14 @@ function initMatrixRain() {
   }
 
   function draw() {
-    ctx.fillStyle = 'rgba(5, 5, 7, 0.10)'
+    ctx.fillStyle = palette.fade
     ctx.fillRect(0, 0, canvas.width, canvas.height)
     ctx.font = fontSize + 'px "JetBrains Mono", monospace'
     for (let i = 0; i < columns; i++) {
       const char = chars[Math.floor(Math.random() * chars.length)]
-      // 头部亮绿色，渐隐
+      // 头部颜色更深/更亮，制造下落拖尾
       const head = Math.random() > 0.975
-      ctx.fillStyle = head ? '#7dffd2' : '#00d992'
+      ctx.fillStyle = head ? palette.head : palette.body
       ctx.fillText(char, i * fontSize, drops[i] * fontSize)
       if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
         drops[i] = 0
@@ -57,6 +75,19 @@ function initMatrixRain() {
   resize()
   window.addEventListener('resize', resize)
   setInterval(draw, 55)
+
+  // 主题切换时换墨色并清屏，避免半屏旧色残影
+  const syncPalette = () => {
+    const next = MATRIX_PALETTES[currentMode()]
+    if (next === palette) return
+    palette = next
+    ctx.clearRect(0, 0, canvas.width, canvas.height)
+    canvas.style.opacity = String(matrixOpacity())
+  }
+  new MutationObserver(syncPalette).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['class'],
+  })
 }
 
 function isHome() {
@@ -75,11 +106,17 @@ function isTopic() {
   )
 }
 
-function toggleMatrix(show: boolean, opacity = 0.14) {
+function matrixOpacity() {
+  const dark = document.documentElement.classList.contains('dark')
+  if (isTopic()) return dark ? 0.07 : 0.06
+  return dark ? 0.14 : 0.1
+}
+
+function toggleMatrix(show: boolean) {
   const c = document.getElementById('matrix-rain') as HTMLCanvasElement | null
   if (!c) return
   c.style.display = show ? 'block' : 'none'
-  c.style.opacity = String(opacity)
+  c.style.opacity = String(matrixOpacity())
 }
 
 // 背景音乐播放器（全局悬浮按钮）
@@ -134,12 +171,9 @@ export default {
 
     const handle = () => {
       window.setTimeout(() => {
-        if (isHome()) {
+        if (isHome() || isTopic()) {
           initMatrixRain()
-          toggleMatrix(true, 0.14)
-        } else if (isTopic()) {
-          initMatrixRain()
-          toggleMatrix(true, 0.07)
+          toggleMatrix(true)
         } else {
           toggleMatrix(false)
         }
