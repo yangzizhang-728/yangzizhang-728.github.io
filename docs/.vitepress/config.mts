@@ -25,6 +25,7 @@ export default defineConfig({
       {
         text: '安全研究',
         items: [
+          { text: '从 OSI 七层看网络安全', link: '/osi-seven-layers-security' },
           { text: 'Agentic AI Top 10 2026', link: '/agentic-ai-top10-2026' },
           { text: 'Agent 安全与 OWASP LLM Top 10', link: '/agentic-ai-top10-2025' }
         ]

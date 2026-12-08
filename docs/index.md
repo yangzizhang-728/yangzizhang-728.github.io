@@ -31,6 +31,15 @@ features:
 <div class="sao-articles">
   <h2>最新文章</h2>
 
+  <a class="article-card" href="/osi-seven-layers-security.html">
+    <div class="article-title">从 OSI 七层看网络安全：攻击面、检测点与防御体系</div>
+    <div class="article-meta">
+      <span class="tag">安全研究</span>
+      <span>2026-12-08</span>
+      <span>osi-seven-layers-security</span>
+    </div>
+  </a>
+
   <a class="article-card" href="/av-evasion-notes.html">
     <div class="article-title">免杀：静态与动态对抗的原理拆解与实战复现</div>
     <div class="article-meta">
