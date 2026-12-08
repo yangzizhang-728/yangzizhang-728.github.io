@@ -1209,54 +1209,7 @@ html:not(.dark) .VPHomeHero .main {
   z-index: 2;
 }
 
-/* 悬浮全息面板：少量、克制、缓慢漂浮 */
-html:not(.dark) .VPHomeHero .main::before,
-html:not(.dark) .VPHomeHero .main::after {
-  content: '';
-  position: absolute;
-  right: 0;
-  width: 186px;
-  height: 108px;
-  border: 1px solid var(--sao-line);
-  border-radius: 8px;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(30, 95, 140, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(30, 95, 140, 0.04) 1px, transparent 1px),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.62), rgba(212, 232, 248, 0.22));
-  background-size: 100% 18px, 24px 100%, 100% 100%;
-  box-shadow: 0 12px 34px rgba(16, 58, 92, 0.08), inset 0 0 26px rgba(255, 255, 255, 0.55);
-  opacity: 0.8;
-  animation: holoFloat 18s ease-in-out infinite alternate;
-}
-
-html:not(.dark) .VPHomeHero .main::before {
-  top: 4%;
-  translate: 26% 0;
-}
-
-html:not(.dark) .VPHomeHero .main::after {
-  bottom: 2%;
-  width: 128px;
-  height: 74px;
-  translate: 62% 0;
-  animation-delay: -7s;
-}
-
-@keyframes holoFloat {
-  from { translate: 26% -6px; }
-  to { translate: 26% 8px; }
-}
-
-/* 第二块面板单独浮动幅度（避免两块同频） */
-html:not(.dark) .VPHomeHero .main::after {
-  animation-name: holoFloatSmall;
-}
-
-@keyframes holoFloatSmall {
-  from { translate: 62% 6px; }
-  to { translate: 62% -7px; }
-}
+/* 悬浮全息面板改由 canvas 绘制（见 theme/index.ts 的 chips），此处不再用伪元素 */
 
 /* 导航：冷白玻璃 + 一道极细蓝色发丝线 */
 html:not(.dark) .VPNav {
@@ -1359,8 +1312,6 @@ html:not(.dark) ::-webkit-scrollbar-thumb:hover {
 
 /* 小屏：收起全息面板与状态标签，避免挤压文字 */
 @media (max-width: 900px) {
-  html:not(.dark) .VPHomeHero .main::before,
-  html:not(.dark) .VPHomeHero .main::after,
   html:not(.dark) .VPHomeHero .container::after {
     display: none;
   }
