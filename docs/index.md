@@ -31,6 +31,15 @@ features:
 <div class="sao-articles">
   <h2>最新文章</h2>
 
+  <a class="article-card" href="/sub2api-newapi-relay.html">
+    <div class="article-title">Sub2API × New API：把订阅制 AI 账号做成自己的 API 中转站</div>
+    <div class="article-meta">
+      <span class="tag">实战笔记</span>
+      <span>2026-12-09</span>
+      <span>sub2api-newapi-relay</span>
+    </div>
+  </a>
+
   <a class="article-card" href="/osi-seven-layers-security.html">
     <div class="article-title">从 OSI 七层看网络安全：攻击面、检测点与防御体系</div>
     <div class="article-meta">

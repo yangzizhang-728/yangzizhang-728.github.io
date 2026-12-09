@@ -41,6 +41,7 @@ export default defineConfig({
       {
         text: '实战笔记',
         items: [
+          { text: 'Sub2API × New API 中转站', link: '/sub2api-newapi-relay' },
           { text: '免杀：静态与动态对抗', link: '/av-evasion-notes' }
         ]
       }
